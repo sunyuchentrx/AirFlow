@@ -1,8 +1,21 @@
-# AirFlow
+<p align="center">
+  <img src="assets/icon/airflow_logo.png" width="88" height="88" alt="AirFlow Logo" />
+</p>
 
-像空气一样存在，让流量自然流动。
+<h1 align="center">AirFlow</h1>
 
-**AirFlow** 是一款极简风格、AI 驱动的跨平台代理客户端，基于 **Flutter** 与 **Concord**（Rust 代理内核）构建。只需粘贴订阅链接，其余的分流编排、延迟测速、故障诊断与自愈全部交给 Agent 完成。
+<p align="center">
+  像空气一样存在，让流量自然流动。<br/>
+  极简风格、AI 驱动的跨平台代理客户端（Flutter + Concord Rust 内核）。
+</p>
+
+## 界面预览
+
+> 以下预览均由真实 Flutter 界面组件在隔离环境中配合示例数据渲染生成，不包含任何本机截图或个人信息。
+
+| 首次导入 | 主界面（暗色 · 对话反馈） | 主界面（亮色） | 节点选择 |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/screenshots/onboarding_dark.png" width="210" alt="首次导入" /> | <img src="docs/screenshots/home_dark.png" width="210" alt="主界面暗色" /> | <img src="docs/screenshots/home_light.png" width="210" alt="主界面亮色" /> | <img src="docs/screenshots/nodes_dark.png" width="210" alt="节点选择" /> |
 
 ## 核心特性
 

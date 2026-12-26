@@ -196,10 +196,11 @@ class _OnboardingViewState extends State<OnboardingView> {
                               ),
                               shape: const StadiumBorder(),
                               padding: const EdgeInsets.symmetric(vertical: 14),
-                              textStyle: const TextStyle(
-                                fontSize: 13,
-                                fontWeight: FontWeight.w600,
-                              ),
+                              textStyle: Theme.of(context).textTheme.labelMedium
+                                  ?.copyWith(
+                                    fontSize: 13,
+                                    fontWeight: FontWeight.w600,
+                                  ),
                             ),
                             child: const Text('开始连接'),
                           ),
